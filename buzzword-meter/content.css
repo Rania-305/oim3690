@@ -1,0 +1,13 @@
+#buzzword-banner {
+  position: sticky;
+  top: 0;
+  z-index: 999999;
+  padding: 10px 16px;
+  background: #ffcc00;
+  color: #1a1a1a;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
