@@ -14,6 +14,9 @@ Link: https://rania-305.github.io/Mini-Project-2/index.html
 ## Mini-Project 3
 Link: https://rania-305.github.io/useful-tool/
 
+## Mini Project 4
+Link: https://rania-305.github.io/Research-Race/
+
 ## Lightning Talk 2
 Link: https://rania-305.github.io/oim3690/lightningtalk2.html
 
