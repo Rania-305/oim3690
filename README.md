@@ -20,6 +20,9 @@ Link: https://rania-305.github.io/Research-Race/
 ## Lightning Talk 2
 Link: https://rania-305.github.io/oim3690/lightningtalk2.html
 
+## AI Chat (In- Class Practice)
+https://oim3690vercel.vercel.app/ai-chat.html
+
 ```js
 const button = document.querySelector('#btn');
 button.addEventListener('click', () => {
