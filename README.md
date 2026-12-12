@@ -17,6 +17,9 @@ Link: https://rania-305.github.io/useful-tool/
 ## Mini Project 4
 Link: https://rania-305.github.io/Research-Race/
 
+## Final Project
+Link: https://library-jade-omega.vercel.app/
+
 ## Lightning Talk 2
 Link: https://rania-305.github.io/oim3690/lightningtalk2.html
 
